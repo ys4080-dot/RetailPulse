@@ -95,6 +95,10 @@ The four interactive Plotly charts are:
 3. Median monthly seasonal index heatmap  
 4. Holiday sales uplift compared with 2025 year-over-year sales growth
 
+### Dashboard Screenshot
+
+![RetailPulse dashboard](assets/dashboard.png)
+
 ## **Key Findings**
 
 The included 2017–2025 SQLite snapshot contains 540 monthly observations across five retail industries, with 108 months per industry.
