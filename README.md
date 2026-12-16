@@ -147,22 +147,3 @@ This project analyzes monthly, industry-level sales data. It does not contain tr
 
 Sales values are nominal and are not adjusted for inflation. The holiday uplift is a descriptive comparison of average November–December sales with average January–October sales; it should not be interpreted as the effect of a specific promotion.
 
-```
-
-```
-
-&nbsp;
-
-&nbsp;
-
-&nbsp;
-
-&nbsp;
-
-&nbsp;
-
-&nbsp;
-
-&nbsp;
-
-&nbsp;
