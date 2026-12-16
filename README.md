@@ -95,7 +95,7 @@ The four interactive Plotly charts are:
 3. Median monthly seasonal index heatmap  
 4. Holiday sales uplift compared with 2025 year-over-year sales growth
 
-### Dashboard Screenshot
+### **Dashboard Screenshot**
 
 ![RetailPulse dashboard](assets/dashboard.png)
 
